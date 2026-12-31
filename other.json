@@ -3,7 +3,8 @@
     "softWrap": true
   },
   "general": {
-    "confirmExit": false
+    "confirmExit": false,
+    "openProjectIn": "new"
   },
   "notifications": {
     "muted": [
