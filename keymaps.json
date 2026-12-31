@@ -1,0 +1,123 @@
+{
+  "customKeymaps": {
+    "custom.eclipse-copy": {
+      "name": "Eclipse copy",
+      "overrides": {
+        "code.completion": [
+          "Alt+/"
+        ],
+        "code.cyclicExpandWord": [],
+        "code.extendSelection": [],
+        "code.moveLineDown": [
+          "Alt+Shift+Down"
+        ],
+        "code.moveLineUp": [
+          "Alt+Shift+Up"
+        ],
+        "code.reformat": [
+          "Ctrl+Shift+L",
+          "Ctrl+Shift+S"
+        ],
+        "code.shrinkSelection": [],
+        "find.inFile": [
+          "Ctrl+F"
+        ],
+        "find.replaceInFile": [
+          "Ctrl+F",
+          "Alt+F"
+        ],
+        "refactor.extractMethod": [
+          "Alt+Shift+M",
+          "Ctrl+Alt+M"
+        ],
+        "refactor.extractVariable": [
+          "Ctrl+Alt+V"
+        ]
+      },
+      "parent": "eclipse-windows"
+    }
+  },
+  "keymap": "eclipse-windows",
+  "keymapOverrides": {
+    "code.commentLine": [
+      "Ctrl+/",
+      "Ctrl+NumpadDivide"
+    ],
+    "code.completion": [
+      "Alt+/"
+    ],
+    "code.cyclicExpandWord": [],
+    "code.extendSelection": [],
+    "code.fold": [
+      "Ctrl+-",
+      "Ctrl+NumpadSubtract"
+    ],
+    "code.moveLineDown": [
+      "Shift+Alt+Down"
+    ],
+    "code.moveLineUp": [
+      "Shift+Alt+Up"
+    ],
+    "code.pasteFromHistory": [
+      "Ctrl+Shift+V",
+      "Ctrl+Shift+Insert"
+    ],
+    "code.reformat": [
+      "Shift+Ctrl+L",
+      "Ctrl+S"
+    ],
+    "code.showIntentions": [
+      "Alt+Enter",
+      "Alt+Shift+J",
+      "Ctrl+Shift+M"
+    ],
+    "code.shrinkSelection": [],
+    "code.smartTypeCompletion": [
+      "Alt+Shift+Space"
+    ],
+    "code.unfold": [
+      "Ctrl+=",
+      "Ctrl+NumpadAdd"
+    ],
+    "editor.closeTab": [
+      "Ctrl+F4"
+    ],
+    "editor.decreaseFontSize": [],
+    "editor.increaseFontSize": [],
+    "file.save": [],
+    "file.saveAs": [],
+    "find.inFile": [
+      "Ctrl+F"
+    ],
+    "find.next": [],
+    "find.replaceInFile": [
+      "Alt+F"
+    ],
+    "find.usagesInFile": [
+      "Ctrl+Shift+G"
+    ],
+    "navigate.methodHierarchy": [
+      "Ctrl+Shift+H"
+    ],
+    "project.reformatCode": [
+      "Shift+Ctrl+L",
+      "Ctrl+S"
+    ],
+    "project.rename": [
+      "Shift+Alt+R"
+    ],
+    "refactor.extractMethod": [
+      "Shift+Alt+M",
+      "Ctrl+Alt+M"
+    ],
+    "refactor.extractVariable": [
+      "Ctrl+Alt+V"
+    ],
+    "refactor.rename": [
+      "Shift+Alt+R"
+    ],
+    "toolwindow.closeContent": [
+      "Ctrl+F4"
+    ]
+  }
+}

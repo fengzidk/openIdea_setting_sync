@@ -1,0 +1,17 @@
+{
+  "console": {
+    "softWrap": true
+  },
+  "general": {
+    "confirmExit": false
+  },
+  "notifications": {
+    "muted": [
+      {
+        "id": "app.settingsImport",
+        "title": "Settings imported",
+        "verbatim": false
+      }
+    ]
+  }
+}
