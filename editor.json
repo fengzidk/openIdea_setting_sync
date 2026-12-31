@@ -1,5 +1,11 @@
 {
   "editor": {
+    "appearance": {
+      "methodSeparators": false
+    },
+    "breadcrumbs": {
+      "show": true
+    },
     "colorScheme": "custom-26b734de-08c6-49ab-b836-327c4afe770d",
     "customSchemes": {
       "custom-18db8a4d-c640-4e22-b8d2-12f975ddb521": {
